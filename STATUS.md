@@ -46,9 +46,14 @@ Di `~/workspace/makefun/entries/u-quiet-pika-28-9142-your-pillow-s-funniest-one-
 
 ## Bundle + kit check
 
-- Bundle + hasil kit check dicatat di revisi STATUS berikutnya setelah
-  bundle dibuat dari kit segar; agen utama re-bundle --muse-usage +
-  kit check ulang sebelum submit seperti biasa.
+- Bundle worker GAGAL dibuat: kit segar menolak --prompt-origin
+  scheduled maupun other tanpa --prompt-file berisi kata pengguna
+  ("bundle fills the prompt only from a message they typed").
+  Prompt file TIDAK dikarang. Agen utama: bundle dari kit segar
+  (--parent-session sesi utama, --system-prompt
+  ~/workspace/system/system_prompt.md, --muse-usage) + kit check
+  sebelum submit, seperti biasa. Kit segar ada di /tmp/pillow-kit
+  (unduh ulang bila sudah hilang).
 - Catatan API key: kedaluwarsa sejak 16 Des (401) — submit tertahan
   reconnect oleh pengguna/agen utama.
 
